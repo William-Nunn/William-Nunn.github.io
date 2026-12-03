@@ -24,7 +24,7 @@ title: "Showcase"
 ## Podcasts
 
 <iframe 
-  src="https://www.podbean.com/player-v2/?from=embed&i=jmb5g-1afc3ba-pb&square=1&share=1&download=1&fonts=Arial&skin=1&font-color=auto&rtl=0&logo_link=episode_page&btn-skin=7&size=300" loading="lazy" allowfullscreen=""></iframe>
+  src="https://www.podbean.com/player-v2/?from=embed&i=jmb5g-1afc3ba-pb&square=1&share=1&download=1&fonts=Arial&skin=1&font-color=auto&rtl=0&logo_link=episode_page&btn-skin=7&size=600" loading="lazy" </iframe>
   title="The Hegemony Horror Episode 1 Trailer"
   width="100%" 
   height="232"
