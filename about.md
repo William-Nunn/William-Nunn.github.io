@@ -10,11 +10,13 @@ permalink: /about/
 >
 > **Frank Herbert**
 
-I am called The Voice That Cooks. It's not just because I'm a voice actor who loves to cook. My voice has plenty of flavors to spice up the tone, energy, and authenticity you need for your characters. If your character happens to be a chef making a delicious meal, all the better! I have played cackling crazies, Dragonborn bards, supervillains, gruff soldiers, nervous nerds, and more! I also have a background acting in short films and theatre and I have plenty of experience with improv. I'm reliable with communication and wanting to get the character right for you!
+Greetings! I'm William Nunn. Aka The Voice That Cooks! I'm a voice actor, writer, and content creator who specializes in creating audio dramas. I started out in short films and theatre productions before jumping into voice over for audio dramas, narration, and video games. My natural voice is warm, approachable, and like a bearhug. But I can also play crazy cultists, medieval bards, brave warriors, scary creatures, arrogant boxers, and timid scientists. 
+
+When I'm not behind the mic, I enjoy playing video games, making Mexican Cuisine, reading (and writing) comics, obsessing over Dune, or working on my current project: The Hegemony Horror. 
 
 I'd love to cook something up with you! Email me anytime at [{{site.email}}](mailto:{{site.email}})
 
-While you're here, feel free to listen to my character demo and my podcasts that are available on my website: Voices That Cook and One Shots: D&D Character Podcast!
+While you're here, feel free to listen to my character demo, my raw sample, and my podcasts! More to come! 
 
 ## Testimonials
 
