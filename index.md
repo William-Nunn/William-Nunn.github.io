@@ -1,7 +1,6 @@
 ---
 layout: default
 title: "Character Voice Actor"
-Email: wnunnVO2814@gmail.com
 ---
 
 ## Character Voice Reel
