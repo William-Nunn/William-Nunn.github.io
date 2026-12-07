@@ -2,7 +2,7 @@
 layout: default
 title: "Character Voice Actor"
 ---
-Welcome to my website! I'm a Character Voice Actor who specializes in audio dramas! Enjoy your visit! Email me anytime at wnunnVO2814@gmail.com for inquiries!
+Welcome to my website! I'm William Nunn, a Character Voice Actor with over 10 years of experience in Audio Dramas! Check out my Character Voice Reel, Raw Audio Sample, and Podcast links below! Enjoy your visit! Email me anytime at wnunnVO2814@gmail.com for inquiries!
 
 ## Character Voice Reel
 
