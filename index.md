@@ -2,6 +2,7 @@
 layout: default
 title: "Character Voice Actor"
 ---
+Welcome to my website! I'm a Character Voice Actor who specializes in audio dramas! Enjoy your visit! Email me anytime at wnunnVO2814@gmail.com for inquiries!
 
 ## Character Voice Reel
 
