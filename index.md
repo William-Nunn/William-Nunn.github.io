@@ -23,12 +23,11 @@ title: "Character Voice Actor"
 
 ## Podcasts
 
-I acted, wrote, edited, directed, produced, and composed music for The Hegemony Horror. More episodes to come!
 <iframe title="The Hegemony Horror Episode 1 Trailer" height="315" width="100%" style="border: none;" scrolling="no" data-name="pb-iframe-player" src="https://www.podbean.com/player-v2/?i=tsekk-1569674-pbblog-playlist&share=1&download=1&rtl=0&fonts=Arial&skin=1&font-color=auto&logo_link=episode_page&order=episodic&limit=10&filter=all&ss=a713390a017602015775e868a2cf26b0&btn-skin=7&size=815" allowfullscreen=""></iframe>
 
  ---
 
-[Listen on Podbean]((https://thehegemonyhorror.podbean.com/)){: .iframe-backup-link}
+[I acted, wrote, edited, directed, produced, and composed music for The Hegemony Horror. More episodes to come! Listen on Podbean]((https://thehegemonyhorror.podbean.com/)){: .iframe-backup-link}
 
 <iframe
   src="https://open.spotify.com/embed/show/7Ewd7bSxDH4dbvkfT6YCt2?utm_source=generator"
@@ -39,7 +38,7 @@ I acted, wrote, edited, directed, produced, and composed music for The Hegemony 
   loading="lazy"
 ></iframe>
 
-[I chat with voice actors about their careers and cooking.](https://open.spotify.com/show/7Ewd7bSxDH4dbvkfT6YCt2){: .iframe-backup-link}
+[I chat with voice actors about their careers and cooking. Listen on Spotify!](https://open.spotify.com/show/7Ewd7bSxDH4dbvkfT6YCt2){: .iframe-backup-link}
 
 ---
 
@@ -52,6 +51,6 @@ I acted, wrote, edited, directed, produced, and composed music for The Hegemony 
   loading="lazy"
 ></iframe>
 
-[I play Odysseus Klaw in an improv series where he encounters other characters created by voice actors for Dungeons & Dragons.](https://open.spotify.com/show/1dX36qipnRNBGu1MYpvHcA){: .iframe-backup-link} 
+[I play Odysseus Klaw in an improv series where he encounters other characters created by voice actors for Dungeons & Dragons. Listen on Spotify!](https://open.spotify.com/show/1dX36qipnRNBGu1MYpvHcA){: .iframe-backup-link} 
 
 If you'd like to work together, feel free to email me anytime at wnunnVO2814@gmail.com! 
