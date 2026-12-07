@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Character Voice Actor"
+Email: wnunnVO2814@gmail.com
 ---
 
 ## Character Voice Reel
@@ -27,7 +28,7 @@ title: "Character Voice Actor"
 
  ---
 
-[I acted, wrote, edited, directed, produced, and composed music for The Hegemony Horror. More episodes to come! Listen on Podbean]((https://thehegemonyhorror.podbean.com/)){: .iframe-backup-link}
+[I acted, wrote, edited, directed, produced, and composed music for The Hegemony Horror. More episodes to come! Listen on Podbean!]((https://thehegemonyhorror.podbean.com/)){: .iframe-backup-link}
 
 <iframe
   src="https://open.spotify.com/embed/show/7Ewd7bSxDH4dbvkfT6YCt2?utm_source=generator"
