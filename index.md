@@ -2,9 +2,9 @@
 layout: default
 title: "Character Voice Actor"
 ---
-I'm William Nunn, a Character Voice Actor with over 10 years of experience in Audio Dramas! Email me anytime at wnunnVO2814@gmail.com for inquiries!
+I'm William Nunn, an American voice actor based in Dallas, TX. I have experience in voicing in animation, video games, audiobooks, and audio dramas! I also write, direct, and compose music for audio dramas as well. Take a look around while you're here.  Email me anytime at wnunnVO2814@gmail.com for inquiries!
 
-## Character Voice Reel
+## Animatoin Reel
 
 <iframe src="https://drive.google.com/file/d/1AQr4mbrAj0DMj_JwcnJgkUwmKl64utbl/preview" width="640" height="480" allow="autoplay"
   width="100%"
@@ -13,7 +13,7 @@ I'm William Nunn, a Character Voice Actor with over 10 years of experience in Au
 ></iframe>
 
 
-## Raw Audio Sample
+## Raw Audio Sample: 
 
 <iframe src="https://drive.google.com/file/d/1VKlK9E6wLHzSerL4UgSSOeLoG31I5Isa/preview" width="640" height="480" allow="autoplay">
   width="100%" 
@@ -54,4 +54,4 @@ I'm William Nunn, a Character Voice Actor with over 10 years of experience in Au
 
 [I play Odysseus Klaw in an improv series where he encounters other characters created by voice actors for Dungeons & Dragons. Listen on Spotify!](https://open.spotify.com/show/1dX36qipnRNBGu1MYpvHcA){: .iframe-backup-link} 
 
-If you'd like to work together, feel free to email me anytime at wnunnVO2814@gmail.com! 
+Thank you for visiting! If you'd like to work together, email me anytime at wnunnVO2814@gmail.com! 
