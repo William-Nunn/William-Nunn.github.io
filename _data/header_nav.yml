@@ -3,8 +3,8 @@
 - title: About
   link: /about/
 # take out the '#' in the NEXT TWO lines (NOT THIS ONE) to re-enable the gallery, make sure spacing matches the rest
-#- title: Gallery
-#  link: /gallery/
+- title: Gallery
+  link: /gallery/
 - title: Resume
-  link: /content/documents/William-Nunn-VO-Resume.pdf
+  link: /content/documents/William-Nunn-VO-Resume.pdf.pdf
   openNewTab: true
