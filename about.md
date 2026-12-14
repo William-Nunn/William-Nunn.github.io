@@ -8,11 +8,11 @@ permalink: /about/
 
 > _"The mystery of life isn't a problem to solve, but a reality to experience."_
 >
-> **Frank Herbert**
+> **Frank Herbert - Dune**
 
-Greetings! I'm William Nunn. Aka The Voice That Cooks! I'm a Character Voice Actor, Writer, and Content Creator who specializes in Creating Audio Dramas. I started out in short films and theatre productions before jumping into voice over for audio dramas, narration, and video games.  
+Growing up in Tennessee, I initially wanted to pursue music (primarily through bass guitar and piano). But during college, I wanted to become a filmmaker which led to me wanting to become a director. And to be a better director, I wanted to understand acting so I could direct actors better. And that's how my journey with voice acting began. Since 2016, I've had the pleasure of performing in audiobooks, animation, guided museum tours, video games, and audio dramas. Around that time, I also started writing, directing, and producing my own audio dramas. It was a great way to add projects to my resume and work with talent collaborators and friends that I really wanted to work with. I have learned so much from making comedy audio dramas that would consist of myself and another actor to mutli-cast immersive experiences like The Hegemony Horror.
 
-When I'm not behind the mic, I enjoy playing video games, making Mexican Cuisine, reading (and writing) comics, obsessing over Dune, or working on my current project: The Hegemony Horror. 
+When I’m not behind the mic, I love cooking, and like my voice, I have a lot of recipes and flavors. I also enjoy playing video games, making Mexican Cuisine, reading (and writing) comics, obsessing over Dune, or working on my current project: The Hegemony Horror. 
 
 I'd love to cook something up with you! Email me anytime at [{{site.email}}](mailto:{{site.email}}) to talk about your project, your favorite current read, or even share recipes. I got plenty. 
 
