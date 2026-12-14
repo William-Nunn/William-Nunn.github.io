@@ -5,6 +5,7 @@
     <a
       href="https://twitter.com/{{site.twitter.username}}"
       title="Twitter - @{{site.twitter.username}}"
+      target="_blank" rel="noopener noreferrer"
     >
       <img
         src="{{ 'content/icons/twitter.svg' | relative_url }}"
@@ -16,6 +17,7 @@
     <a
       href="https://instagram.com/{{site.instagram.username}}"
       title="Instagram - @{{site.instagram.username}}"
+      target="_blank" rel="noopener noreferrer"
     >
       <img
         src="{{ 'content/icons/instagram.svg' | relative_url }}"
@@ -24,7 +26,11 @@
         width="{{iconSize}}"
       />
     </a>
-    <a href="mailto:{{site.email}}" title="{{site.email}}">
+    <a
+      href="mailto:{{site.email}}"
+      title="{{site.email}}"
+      target="_blank" rel="noopener noreferrer"
+    >
       <img
         src="{{ 'content/icons/envelope.svg' | relative_url }}"
         alt="Email - {{site.email}}"
@@ -32,7 +38,11 @@
         width="{{iconSize}}"
       />
     </a>
-    <a href="{{ 'feed.xml' | relative_url }}" title="RSS Feed">
+    <a
+      href="{{ 'feed.xml' | relative_url }}"
+      title="RSS Feed"
+      target="_blank" rel="noopener noreferrer"
+    >
       <img
         src="{{ 'content/icons/rss.svg' | relative_url }}"
         alt="RSS Feed for William Nunn's website"
@@ -41,5 +51,9 @@
       />
     </a>
   </div>
-  <a id="site-email" href="mailto:{{site.email}}">{{site.email}}</a>
+  <a
+    id="site-email"
+    href="mailto:{{site.email}}"
+    target="_blank" rel="noopener noreferrer"
+  >{{site.email}}</a>
 </footer>
