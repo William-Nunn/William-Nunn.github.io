@@ -2,11 +2,17 @@
 
 Personal website of William Nunn / VoiceThatCooks
 
-Hosted at https://williamnunnvo.com
+Hosted at <https://williamnunnvo.com>
 
 Built by [Lance Drane](https://github.com/Lance-Drane)
 
 Below are some website maintenance tips.
+
+## Updating the resume name
+
+For the header link to work, you need to make sure that the name of the resume file in `content/documents/` matches the value in [_data/header_nav.yml](_data/header_nav.yml) . It is HIGHLY RECOMMENDED that the name of the file does NOT include spaces or other special characters in it, because you will find it difficult to share the link if you do (for example, every space will show up as `%20`).
+
+Note that other files will still show up on your website but won't have a direct link to them.
 
 ## Adding content
 

@@ -2,7 +2,9 @@
 layout: default
 title: "American Voice Actor"
 ---
-I'm William Nunn, an American voice actor with a home studio based in Dallas, TX. I have experience voicing in animation, video games, audiobooks, and audio dramas! I also write, direct, and compose music for audio dramas as well. Take a look around while you're here.  Email me anytime at wnunnVO2814@gmail.com for inquiries!
+I'm William Nunn, an American voice actor with a home studio based in Dallas, TX. I have experience voicing in animation, video games, audiobooks, and audio dramas! I also write, direct, and compose music for audio dramas as well. Take a look around while you're here.  Email me anytime at <wnunnVO2814@gmail.com> for inquiries!
+
+![William Nunn's Portrait](/content/images/headshot.jpg)
 
 ## Animation Voice Reel
 
@@ -12,15 +14,13 @@ I'm William Nunn, an American voice actor with a home studio based in Dallas, TX
   loading="lazy"
 ></iframe>
 
-
-## Raw Audio Sample: 
+## Raw Audio Sample
 
 <iframe src="https://drive.google.com/file/d/1VKlK9E6wLHzSerL4UgSSOeLoG31I5Isa/preview" width="640" height="480" allow="autoplay">
-  width="100%" 
+  width="100%"
   height="500"
   loading="lazy"
 ></iframe>
-
 
 ## Podcasts
 
@@ -33,7 +33,7 @@ I'm William Nunn, an American voice actor with a home studio based in Dallas, TX
 <iframe
   src="https://open.spotify.com/embed/show/7Ewd7bSxDH4dbvkfT6YCt2?utm_source=generator"
   title="Voices That Cook Podcast"
-  width="100%" 
+  width="100%"
   height="232"
   allow="clipboard-write"
   loading="lazy"
@@ -52,6 +52,6 @@ I'm William Nunn, an American voice actor with a home studio based in Dallas, TX
   loading="lazy"
 ></iframe>
 
-[I play Odysseus Klaw in an improv series where he encounters other characters created by voice actors for Dungeons & Dragons. Listen on Spotify!](https://open.spotify.com/show/1dX36qipnRNBGu1MYpvHcA){: .iframe-backup-link} 
+[I play Odysseus Klaw in an improv series where he encounters other characters created by voice actors for Dungeons & Dragons. Listen on Spotify!](https://open.spotify.com/show/1dX36qipnRNBGu1MYpvHcA){: .iframe-backup-link}
 
-Thank you for visiting! If you'd like to work together, email me anytime at wnunnVO2814@gmail.com! If you'd like to direct my performance in a live session, you can connect to my home studio via Zoom, Discord, Source Connect, Google Meet, plus many more available options. I am also available to record locally for any studios in the Dallas-Fort Worth area of Texas, USA. 
+Thank you for visiting! If you'd like to work together, email me anytime at <wnunnVO2814@gmail.com>! If you'd like to direct my performance in a live session, you can connect to my home studio via Zoom, Discord, Source Connect, Google Meet, plus many more available options. I am also available to record locally for any studios in the Dallas-Fort Worth area of Texas, USA.
