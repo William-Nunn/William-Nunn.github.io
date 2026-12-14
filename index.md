@@ -54,4 +54,4 @@ I'm William Nunn, an American voice actor with a home studio based in Dallas, TX
 
 [I play Odysseus Klaw in an improv series where he encounters other characters created by voice actors for Dungeons & Dragons. Listen on Spotify!](https://open.spotify.com/show/1dX36qipnRNBGu1MYpvHcA){: .iframe-backup-link} 
 
-Thank you for visiting! If you'd like to work together, email me anytime at wnunnVO2814@gmail.com! 
+Thank you for visiting! If you'd like to work together, email me anytime at wnunnVO2814@gmail.com! If you'd like to direct my performance in a live session, you can connect to my home studio via Zoom, Discord, Source Connect, Google Meet, plus many more available options. I am also available to record locally for any studios in the Dallas-Fort Worth area of Texas, USA. 
