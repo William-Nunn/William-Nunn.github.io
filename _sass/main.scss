@@ -79,6 +79,23 @@ iframe {
 }
 
 /*******************
+COMMON CLASSES
+*******************/
+
+// visually hidden but read by assistive text
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/*******************
 MARKDOWN CONTENT
 ********************/
 // The most important block; everything here should allow for easy editing of content markdown files, without being concerned with HTML-specific markup.
@@ -95,6 +112,7 @@ MARKDOWN CONTENT
   }
   a {
     color: $secondary-color;
+    text-decoration: dotted;
   }
   a:hover {
     text-decoration: underline;
@@ -135,12 +153,11 @@ MARKDOWN CONTENT
   }
 }
 
-
 /********************************
 HERO IMAGE - even works on IOS!
 ********************************/
 
-#site-look-at-this-guy {
+#site-background-image {
   background-repeat: no-repeat;
   background-position: center center;
   background-size: 100vw 100vh;
@@ -232,7 +249,8 @@ HERO IMAGE - even works on IOS!
     padding: 0.1em;
 
     // TODO this whole "div" section is kind of a sloppy hack, it's used to fade in the sabers onload while keeping the user from seeing the saber animation
-    div {
+    > span:not(.visually-hidden) {
+      display: block;
       opacity: 0; // TODO kind of hackish, may need to resort to Javascript here
       animation: fadein 0.2s ease 0.5s forwards; // TODO hackish solution used with opacity to stop the saber animation from playing the first time
       position: relative;
@@ -241,7 +259,7 @@ HERO IMAGE - even works on IOS!
       height: 100%;
     }
 
-    span {
+    > span > span {
       display: block;
       position: absolute;
       height: 25%;
@@ -425,5 +443,6 @@ CLASSES
 // add this class to any link element associated with an iframe
 .iframe-backup-link {
   font-size: 0.75em;
+  text-decoration: none;
 }
 

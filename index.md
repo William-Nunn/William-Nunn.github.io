@@ -4,7 +4,7 @@ title: "American Voice Actor"
 ---
 I'm William Nunn, an American voice actor with a home studio based in Dallas, TX. I have experience voicing in animation, video games, audiobooks, and audio dramas! I also write, direct, and compose music for audio dramas as well. Take a look around while you're here.  Email me anytime at <wnunnVO2814@gmail.com> for inquiries!
 
-![William Nunn's Portrait](/content/images/headshot.jpg)
+![William Nunn's Portrait](/content/images/headshot.jpg){: width='478' height='598' }
 
 ## Animation Voice Reel
 
@@ -12,11 +12,11 @@ I'm William Nunn, an American voice actor with a home studio based in Dallas, TX
   title="William Nunn - Animation Voice Reel"
   src="https://drive.google.com/file/d/1AQr4mbrAj0DMj_JwcnJgkUwmKl64utbl/preview"
   width="100%"
-  height="500"
+  height="250"
   loading="lazy"
 ></iframe>
 
-[Download ⤓](https://drive.google.com/uc?export=download&id=1AQr4mbrAj0DMj_JwcnJgkUwmKl64utbl){: download .iframe-backup-link}
+[Download - Voice Reel⤓](https://drive.google.com/uc?export=download&id=1AQr4mbrAj0DMj_JwcnJgkUwmKl64utbl){: download='' .iframe-backup-link}
 
 ## Raw Audio Sample
 
@@ -24,10 +24,9 @@ I'm William Nunn, an American voice actor with a home studio based in Dallas, TX
   title="William Nunn - Raw Audio Sample"
   src="https://drive.google.com/file/d/1VKlK9E6wLHzSerL4UgSSOeLoG31I5Isa/preview"
   width="100%"
-  height="500"
+  height="250"
   loading="lazy"
 ></iframe>
-
 
 ## Podcasts
 

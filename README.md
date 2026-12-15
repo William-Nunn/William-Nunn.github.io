@@ -64,7 +64,7 @@ To add an iframe (see above for information about the attributes):
 To add a download link:
 
 ```md
-[Download ⤓](https://drive.google.com/uc?export=download&id=<FILE_ID>){: download .iframe-backup-link}
+[Download ⤓](https://drive.google.com/uc?export=download&id=<FILE_ID>){: download='' .iframe-backup-link}
 ```
 
 ## Running locally
