@@ -1,4 +1,4 @@
-/********************** 
+/**********************
 VARIABLES
 **********************/
 
@@ -137,7 +137,7 @@ MARKDOWN CONTENT
 
 
 /********************************
-HERO IMAGE - even works on IOS! 
+HERO IMAGE - even works on IOS!
 ********************************/
 
 #site-look-at-this-guy {
@@ -150,11 +150,11 @@ HERO IMAGE - even works on IOS!
   top: 0;
   left: 0;
   z-index: -9001; // WHAT?! -9000?
-  background-image: url("/content/images/headshot.jpg");
+  background-image: url("/content/images/background.jpg");
 }
 
 /********************************
- HEADER 
+ HEADER
  *******************************/
 
 #site-header {
@@ -285,7 +285,7 @@ HERO IMAGE - even works on IOS!
       top: 80%;
       &:before {
         background-color: #aaeaea;
-        box-shadow: 0 0 0.19em 0.05em #0ff;        
+        box-shadow: 0 0 0.19em 0.05em #0ff;
       }
     }
     #middle-saber {
@@ -294,7 +294,7 @@ HERO IMAGE - even works on IOS!
       animation: middle-saber-out 0.5s ease forwards;
       &:before {
         background-color: #aaeaaa;
-        box-shadow: 0 0 0.19em 0.05em #0f0;        
+        box-shadow: 0 0 0.19em 0.05em #0f0;
       }
     }
   }
@@ -413,8 +413,8 @@ FOOTER
   }
 }
 
-/************************* 
-CLASSES 
+/*************************
+CLASSES
 *************************/
 
 .center {
@@ -427,17 +427,3 @@ CLASSES
   font-size: 0.75em;
 }
 
-.image-gallery {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  img {
-    // padding is so images aren't right on top of each other on widths just greater than the breakpoint
-    padding-left: 5px;
-    padding-right: 5px;
-  }
-}
-
-.image-gallery-header {
-  text-align: center;
-}
