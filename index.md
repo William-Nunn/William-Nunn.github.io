@@ -12,10 +12,10 @@ I'm William Nunn, an American voice actor with a home studio based in Dallas, TX
   controls
   preload="none"
   title="William Nunn - Animation Voice Reel"
-  src="https://drive.google.com/uc?export=download&id=1AQr4mbrAj0DMj_JwcnJgkUwmKl64utbl"
+  src="<https://drive.google.com/uc?export=download&id=1AQr4mbrAj0DMj_JwcnJgkUwmKl64utbl>"
 ></audio>
 
-[Download - Voice Reel⤓](https://drive.google.com/uc?export=download&id=1AQr4mbrAj0DMj_JwcnJgkUwmKl64utbl){: download='' .iframe-backup-link}
+[Download - Voice Reel ⤓](https://drive.google.com/uc?export=download&id=1AQr4mbrAj0DMj_JwcnJgkUwmKl64utbl){: download='' .iframe-backup-link}
 
 ## Raw Audio Sample
 
@@ -23,7 +23,7 @@ I'm William Nunn, an American voice actor with a home studio based in Dallas, TX
   controls
   preload="none"
   title="William Nunn - Raw Audio Sample"
-  src="https://drive.google.com/uc?export=download&id=1VKlK9E6wLHzSerL4UgSSOeLoG31I5Isa"
+  src="<https://drive.google.com/uc?export=download&id=1VKlK9E6wLHzSerL4UgSSOeLoG31I5Isa>"
 ></audio>
 
 ## Podcasts
