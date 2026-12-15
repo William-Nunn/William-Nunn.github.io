@@ -69,18 +69,13 @@ pre {
 
 // Any changes here have to be able to work with iframe code c&p'd from various websites. Some have sane default width/height settings, some don't.
 // We can reasonably make the width/horizontal positioning of all iframes good from here, but height will usually have to be modified from content pages.
-iframe,
-audio {
+iframe {
   border: none;
   max-width: 100%;
   align-self: center;
   @media (min-width: $breakpoints-medium) {
     max-width: $breakpoints-medium;
   }
-}
-
-audio {
-  width: 100%;
 }
 
 /*******************

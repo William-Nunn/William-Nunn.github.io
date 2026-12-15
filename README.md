@@ -61,16 +61,7 @@ To add an iframe (see above for information about the attributes):
 ></iframe>
 ```
 
-For audio files, use a native `<audio>` player instead of an iframe (the Drive iframe player traps keyboard focus, so Tab users can't leave it). This should generally work for any files under 100MB:
-
-```html
-<audio
-  controls
-  preload="none"
-  title="YOUR_DESCRIPTION_HERE"
-  src="https://drive.google.com/uc?export=download&id=<FILE_ID>"
-></audio>
-```
+WARNING: Google Drive audio files, when embedded via an iframe, have a really stupid accessibility issue where they steal your keyboard tab. Unfortunately, using `<audio src="https://drive.google.com/">` does not work. The fix for this is to ALWAYS include `tabindex=-1` and just have keyboard users use a supplementary Download link.
 
 To add a download link:
 
