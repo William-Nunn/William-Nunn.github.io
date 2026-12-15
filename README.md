@@ -66,3 +66,7 @@ If you want to try something out before updating the website, follow these instr
 - Make sure you run all `bundle` commands at the repository root
 - If the terminal spits out an error when trying to serve the website, try running `bundle exec jekyll clean` first to clear cache.
 - Try updating the `github-pages` gem version in `Gemfile` to match the Github Pages dependency list version, and then run `bundle update` again.
+
+## Sources
+
+Background image retrieved from <https://unsplash.com/photos/a-red-sky-with-clouds-and-trees-in-the-foreground-0IvpEBGw8aw>
