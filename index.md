@@ -28,7 +28,6 @@ I'm William Nunn, an American voice actor with a home studio based in Dallas, TX
   loading="lazy"
 ></iframe>
 
-[Download ⤓](https://drive.google.com/uc?export=download&id=1VKlK9E6wLHzSerL4UgSSOeLoG31I5Isa){: download .iframe-backup-link}
 
 ## Podcasts
 
