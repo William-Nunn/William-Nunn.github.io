@@ -48,10 +48,6 @@ img {
   height: auto;
 }
 
-a {
-  text-decoration: none;
-}
-
 blockquote {
   border-left: 0.25em double $primary-color;
   padding-left: 1em;
@@ -99,7 +95,8 @@ COMMON CLASSES
 MARKDOWN CONTENT
 ********************/
 // The most important block; everything here should allow for easy editing of content markdown files, without being concerned with HTML-specific markup.
-#content {
+// make the selector a class, not an id, so other classes can override elements inside of here
+.content {
   display: flex;
   flex-direction: column;
   box-sizing: border-box;
@@ -112,7 +109,7 @@ MARKDOWN CONTENT
   }
   a {
     color: $secondary-color;
-    text-decoration: underline;
+    text-decoration: underline dotted; // links which exist inside text need to have some kind of decoration
   }
   min-height: 100%;
   padding: 0.75em;
@@ -147,6 +144,9 @@ MARKDOWN CONTENT
   transition: transform 0.3s;
   &:focus {
     transform: translateY(10%);
+  }
+  a {
+    text-decoration: none;
   }
 }
 
@@ -192,6 +192,10 @@ HERO IMAGE - even works on IOS!
   }
   @supports (padding-right: env(safe-area-inset-right)) {
     padding-right: calc(env(safe-area-inset-right, 0) + 0.33em);
+  }
+
+  a {
+    text-decoration: none;
   }
 
   h1 {
@@ -411,6 +415,10 @@ FOOTER
   @supports (padding-right: env(safe-area-inset-right)) {
     padding-right: calc(env(safe-area-inset-right, 0) + 0.33em);
   }
+}
+
+a {
+  text-decoration: none;
 }
 
 #site-social-links {
