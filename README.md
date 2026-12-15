@@ -8,7 +8,7 @@ Built by [Lance Drane](https://github.com/Lance-Drane)
 
 Below are some website maintenance tips.
 
-## Updating the resume name
+## Updating the resume file
 
 For the header link to work, you need to make sure that the name of the resume file in `content/documents/` matches the value in [_data/header_nav.yml](_data/header_nav.yml) . It is HIGHLY RECOMMENDED that the name of the file does NOT include spaces or other special characters in it, because you will find it difficult to share the link if you do (for example, every space will show up as `%20`).
 
@@ -24,7 +24,7 @@ If you want to add an entirely new page, edit `_data/header_nav.yml` to update t
 
 ### Markdown cheatsheet
 
-[This file](https://raw.githubusercontent.com/pages-themes/hacker/master/index.md) is a good overview of the formatting you can do with strictly Markdown syntax.
+Currently using Kramdown syntax, [here's a quick reference.](https://kramdown.gettalong.org/quickref.html)
 
 ### Heading rules
 
@@ -45,9 +45,27 @@ Iframes will be centered by default inside the content wrapper.
 
 Always start your path with a `/` character, i.e. `/content/icons/favicon.png` . Images will automatically be centered within the content wrapper.
 
-### Adding images to the gallery
+### Google Docs
 
-You don't need to edit gallery.html at all, but should instead edit `_data/gallery.yml` . You can have multiple sections, and multiple images in each section.
+Replace `<FILE_ID>` with your actual document's ID
+
+To add an iframe (see above for information about the attributes):
+
+```html
+<iframe 
+  title="YOUR_DESCRIPTION_HERE"
+  src="https://drive.google.com/file/d/<FILE_ID>/preview"
+  width="100%"
+  height="500"
+  loading="lazy"
+></iframe>
+```
+
+To add a download link:
+
+```md
+[Download ⤓](https://drive.google.com/uc?export=download&id=<FILE_ID>){: download .iframe-backup-link}
+```
 
 ## Running locally
 

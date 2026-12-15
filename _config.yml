@@ -1,6 +1,6 @@
 ### Website properties ###
 
-# title that is included in every browser tab. You can include an additonal title on each content page, which will make the title look like "{{CONTENT_TITLE}} | {{WEBSITE_TITLE}}" 
+# title that is included in every browser tab. You can include an additonal title on each content page, which will make the title look like "{{CONTENT_TITLE}} | {{WEBSITE_TITLE}}"
 # if you do not explicitly specify the title, {{CONTENT_TITLE}} will be set as the value of the first header it sees
 # if you explicitly specify the title to equal "" (or have no headers - don't do it this way though!), it will use the format "WEBSITE_TITLE | WEBSITE_DESCRIPTION", both of which are defined below
 title: William Nunn # website title
@@ -39,7 +39,7 @@ exclude:
   - vendor/ruby/
   - README.md
 
-# For Github Pages, valid plugins must appear on the list at https://pages.github.com/versions/ ; additional plugins are ignored
+# For Github Pages, valid plugins must appear on the list at https://pages.github.com/versions.json ; additional plugins are ignored
 # default plugins are included here: https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll/about-github-pages-and-jekyll#plugins
 plugins:
   - jekyll-feed

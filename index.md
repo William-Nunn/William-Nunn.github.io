@@ -8,23 +8,40 @@ I'm William Nunn, an American voice actor with a home studio based in Dallas, TX
 
 ## Animation Voice Reel
 
-<iframe src="https://drive.google.com/file/d/1AQr4mbrAj0DMj_JwcnJgkUwmKl64utbl/preview" width="640" height="480" allow="autoplay"
+<iframe
+  title="William Nunn - Animation Voice Reel"
+  src="https://drive.google.com/file/d/1AQr4mbrAj0DMj_JwcnJgkUwmKl64utbl/preview"
   width="100%"
   height="500"
   loading="lazy"
 ></iframe>
+
+[Download ⤓](https://drive.google.com/uc?export=download&id=1AQr4mbrAj0DMj_JwcnJgkUwmKl64utbl){: download .iframe-backup-link}
 
 ## Raw Audio Sample
 
-<iframe src="https://drive.google.com/file/d/1VKlK9E6wLHzSerL4UgSSOeLoG31I5Isa/preview" width="640" height="480" allow="autoplay">
+<iframe
+  title="William Nunn - Raw Audio Sample"
+  src="https://drive.google.com/file/d/1VKlK9E6wLHzSerL4UgSSOeLoG31I5Isa/preview"
   width="100%"
   height="500"
   loading="lazy"
 ></iframe>
 
+[Download ⤓](https://drive.google.com/uc?export=download&id=1VKlK9E6wLHzSerL4UgSSOeLoG31I5Isa){: download .iframe-backup-link}
+
 ## Podcasts
 
-<iframe title="The Hegemony Horror Episode 1 Trailer" height="315" width="100%" style="border: none;" scrolling="no" data-name="pb-iframe-player" src="https://www.podbean.com/player-v2/?i=tsekk-1569674-pbblog-playlist&share=1&download=1&rtl=0&fonts=Arial&skin=1&font-color=auto&logo_link=episode_page&order=episodic&limit=10&filter=all&ss=a713390a017602015775e868a2cf26b0&btn-skin=7&size=815" allowfullscreen=""></iframe>
+<iframe
+  title="The Hegemony Horror Episode 1 Trailer"
+  height="315"
+  width="100%"
+  scrolling="no"
+  data-name="pb-iframe-player"
+  src="https://www.podbean.com/player-v2/?i=tsekk-1569674-pbblog-playlist&share=1&download=1&rtl=0&fonts=Arial&skin=1&font-color=auto&logo_link=episode_page&order=episodic&limit=10&filter=all&ss=a713390a017602015775e868a2cf26b0&btn-skin=7&size=815"
+  allowfullscreen=""
+  loading="lazy"
+></iframe>
 
  ---
 
